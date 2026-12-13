@@ -25,6 +25,12 @@ namespace Inventory
             Load += Form1_Load;
             dataGridView1.CellClick += dataGridView1_CellClick;
             Shown += (s, e) => button4.PerformClick(); // يفتح من غير أي صف متحدد
+
+            // الأصناف
+            comboBox1.Items.AddRange(new string[] { "مسكنات", "مضادات حيوية", "فيتامينات", "أدوية برد" });
+
+            // الموردين
+            comboBox2.Items.AddRange(new string[] { "المورد 1", "المورد 2", "المورد 3" });
         }
 
         private void Form1_Load(object sender, EventArgs e)

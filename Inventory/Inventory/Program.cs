@@ -8,9 +8,14 @@ namespace Inventory
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+
+            // الـ login تفتح الأول، ولو ما دخلش صح البرنامج يقفل
+            using (Form2 login = new Form2())
+            {
+                if (login.ShowDialog() != DialogResult.OK) return;
+            }
+
             Application.Run(new Form1());
         }
     }
